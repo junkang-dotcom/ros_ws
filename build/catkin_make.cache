@@ -1,0 +1,2 @@
+obstacle_detector:robbercorn_detector
+-DCATKIN_DEVEL_PREFIX=/home/user/ros_ws/devel -DCMAKE_INSTALL_PREFIX=/home/user/ros_ws/install -G Unix Makefiles

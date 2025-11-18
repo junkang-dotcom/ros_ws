@@ -1,0 +1,8 @@
+prefix=/home/user/ros_ws/devel
+
+Name: robbercorn_detector
+Description: Description of robbercorn_detector
+Version: 0.1.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: geometry_msgs obstacle_detector sensor_msgs visualization_msgs std_msgs
